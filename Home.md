@@ -1,6 +1,6 @@
 ![](https://www.lectronics.net/wp-content/uploads/2018/03/1470399614_Social_Media-1.png)
 
-Welcome to the ## **Industry-5.0-Lab** wiki!
+Welcome to the **Industry-5.0-Lab** wiki!
 
 Industry 5.0 Lab is a research project focusing on the emerging transition towards more efficient collaboration between human and machines. The general vision of 5.0 is to break the closed loop of design and facilitate the societal transition of productive practices. 
 
